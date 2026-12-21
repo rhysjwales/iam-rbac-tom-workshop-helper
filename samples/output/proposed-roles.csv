@@ -1,0 +1,88 @@
+Role,Department,JobTitle,ClusterSize,Modelled,Entitlement,Holders,ShareOfCluster,Classification
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-AllStaff-Email,8,100%,Birthright
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-AllStaff-Intranet,8,100%,Birthright
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-CustomerServices-Complaints,3,37.5%,Common extra
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-CustomerServices-CRM,8,100%,Birthright
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-CustomerServices-Refunds,2,25%,Occasional
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-CustomerServices-Shared,8,100%,Birthright
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-CustomerServices-Telephony,8,100%,Birthright
+Customer Services | Customer Adviser,Customer Services,Customer Adviser,8,Yes,TVS-Finance-Ledger-Post,1,12.5%,Outlier
+Customer Services | Customer Team Leader,Customer Services,Customer Team Leader,4,Yes,TVS-AllStaff-Email,4,100%,Birthright
+Customer Services | Customer Team Leader,Customer Services,Customer Team Leader,4,Yes,TVS-AllStaff-Intranet,4,100%,Birthright
+Customer Services | Customer Team Leader,Customer Services,Customer Team Leader,4,Yes,TVS-CustomerServices-CRM,4,100%,Birthright
+Customer Services | Customer Team Leader,Customer Services,Customer Team Leader,4,Yes,TVS-CustomerServices-Quality,4,100%,Birthright
+Customer Services | Customer Team Leader,Customer Services,Customer Team Leader,4,Yes,TVS-CustomerServices-Shared,4,100%,Birthright
+Customer Services | Customer Team Leader,Customer Services,Customer Team Leader,4,Yes,TVS-CustomerServices-Telephony,4,100%,Birthright
+Customer Services | Customer Team Leader,Customer Services,Customer Team Leader,4,Yes,TVS-CustomerServices-Workforce,1,25%,Outlier
+Finance | Finance Analyst,Finance,Finance Analyst,7,Yes,TVS-AllStaff-Email,7,100%,Birthright
+Finance | Finance Analyst,Finance,Finance Analyst,7,Yes,TVS-AllStaff-Intranet,7,100%,Birthright
+Finance | Finance Analyst,Finance,Finance Analyst,7,Yes,TVS-Finance-Ledger-Post,3,42.9%,Common extra
+Finance | Finance Analyst,Finance,Finance Analyst,7,Yes,TVS-Finance-Ledger-Read,7,100%,Birthright
+Finance | Finance Analyst,Finance,Finance Analyst,7,Yes,TVS-Finance-Reports,7,100%,Birthright
+Finance | Finance Analyst,Finance,Finance Analyst,7,Yes,TVS-Finance-Shared,7,100%,Birthright
+Finance | Finance Analyst,Finance,Finance Analyst,7,Yes,TVS-Finance-Treasury-View,2,28.6%,Occasional
+Finance | Finance Manager,Finance,Finance Manager,4,Yes,TVS-AllStaff-Email,4,100%,Birthright
+Finance | Finance Manager,Finance,Finance Manager,4,Yes,TVS-AllStaff-Intranet,4,100%,Birthright
+Finance | Finance Manager,Finance,Finance Manager,4,Yes,TVS-Finance-Approver,4,100%,Birthright
+Finance | Finance Manager,Finance,Finance Manager,4,Yes,TVS-Finance-Budget-Admin,1,25%,Outlier
+Finance | Finance Manager,Finance,Finance Manager,4,Yes,TVS-Finance-Ledger-Read,4,100%,Birthright
+Finance | Finance Manager,Finance,Finance Manager,4,Yes,TVS-Finance-Reports,4,100%,Birthright
+Finance | Finance Manager,Finance,Finance Manager,4,Yes,TVS-Finance-Shared,4,100%,Birthright
+Finance | Treasury Analyst,Finance,Treasury Analyst,2,Too small to model,TVS-AllStaff-Email,2,100%,Birthright
+Finance | Treasury Analyst,Finance,Treasury Analyst,2,Too small to model,TVS-AllStaff-Intranet,2,100%,Birthright
+Finance | Treasury Analyst,Finance,Treasury Analyst,2,Too small to model,TVS-Finance-Shared,2,100%,Birthright
+Finance | Treasury Analyst,Finance,Treasury Analyst,2,Too small to model,TVS-Finance-Treasury-Payments,2,100%,Birthright
+Finance | Treasury Analyst,Finance,Treasury Analyst,2,Too small to model,TVS-Finance-Treasury-View,2,100%,Birthright
+Human Resources | HR Adviser,Human Resources,HR Adviser,4,Yes,TVS-AllStaff-Email,4,100%,Birthright
+Human Resources | HR Adviser,Human Resources,HR Adviser,4,Yes,TVS-AllStaff-Intranet,4,100%,Birthright
+Human Resources | HR Adviser,Human Resources,HR Adviser,4,Yes,TVS-HR-Portal,4,100%,Birthright
+Human Resources | HR Adviser,Human Resources,HR Adviser,4,Yes,TVS-HR-Records,4,100%,Birthright
+Human Resources | HR Adviser,Human Resources,HR Adviser,4,Yes,TVS-HR-Recruitment,2,50%,Common extra
+Human Resources | HR Adviser,Human Resources,HR Adviser,4,Yes,TVS-HR-Shared,4,100%,Birthright
+Human Resources | HR Adviser,Human Resources,HR Adviser,4,Yes,TVS-Payroll-BACS-Submit,1,25%,Outlier
+Human Resources | HR Manager,Human Resources,HR Manager,2,Too small to model,TVS-AllStaff-Email,2,100%,Birthright
+Human Resources | HR Manager,Human Resources,HR Manager,2,Too small to model,TVS-AllStaff-Intranet,2,100%,Birthright
+Human Resources | HR Manager,Human Resources,HR Manager,2,Too small to model,TVS-HR-Admin,2,100%,Birthright
+Human Resources | HR Manager,Human Resources,HR Manager,2,Too small to model,TVS-HR-Portal,2,100%,Birthright
+Human Resources | HR Manager,Human Resources,HR Manager,2,Too small to model,TVS-HR-Records,2,100%,Birthright
+Human Resources | HR Manager,Human Resources,HR Manager,2,Too small to model,TVS-HR-Shared,2,100%,Birthright
+IT | Service Desk Analyst,IT,Service Desk Analyst,5,Yes,TVS-AllStaff-Email,5,100%,Birthright
+IT | Service Desk Analyst,IT,Service Desk Analyst,5,Yes,TVS-AllStaff-Intranet,5,100%,Birthright
+IT | Service Desk Analyst,IT,Service Desk Analyst,5,Yes,TVS-IT-RemoteSupport,5,100%,Birthright
+IT | Service Desk Analyst,IT,Service Desk Analyst,5,Yes,TVS-IT-Shared,5,100%,Birthright
+IT | Service Desk Analyst,IT,Service Desk Analyst,5,Yes,TVS-IT-Software-Deploy,2,40%,Common extra
+IT | Service Desk Analyst,IT,Service Desk Analyst,5,Yes,TVS-IT-Ticketing,5,100%,Birthright
+IT | Service Desk Analyst,IT,Service Desk Analyst,5,Yes,TVS-Operations-Stock-Adjust,1,20%,Outlier
+IT | Systems Administrator,IT,Systems Administrator,3,Yes,TVS-AllStaff-Email,3,100%,Birthright
+IT | Systems Administrator,IT,Systems Administrator,3,Yes,TVS-AllStaff-Intranet,3,100%,Birthright
+IT | Systems Administrator,IT,Systems Administrator,3,Yes,TVS-IT-Server-Admin,3,100%,Birthright
+IT | Systems Administrator,IT,Systems Administrator,3,Yes,TVS-IT-Shared,3,100%,Birthright
+IT | Systems Administrator,IT,Systems Administrator,3,Yes,TVS-IT-Ticketing,3,100%,Birthright
+Operations | Fleet Supervisor,Operations,Fleet Supervisor,3,Yes,TVS-AllStaff-Email,3,100%,Birthright
+Operations | Fleet Supervisor,Operations,Fleet Supervisor,3,Yes,TVS-AllStaff-Intranet,3,100%,Birthright
+Operations | Fleet Supervisor,Operations,Fleet Supervisor,3,Yes,TVS-Operations-Fleet,3,100%,Birthright
+Operations | Fleet Supervisor,Operations,Fleet Supervisor,3,Yes,TVS-Operations-Fleet-Admin,3,100%,Birthright
+Operations | Fleet Supervisor,Operations,Fleet Supervisor,3,Yes,TVS-Operations-Shared,3,100%,Birthright
+Operations | Operations Coordinator,Operations,Operations Coordinator,6,Yes,TVS-AllStaff-Email,6,100%,Birthright
+Operations | Operations Coordinator,Operations,Operations Coordinator,6,Yes,TVS-AllStaff-Intranet,6,100%,Birthright
+Operations | Operations Coordinator,Operations,Operations Coordinator,6,Yes,TVS-Operations-Fleet,6,100%,Birthright
+Operations | Operations Coordinator,Operations,Operations Coordinator,6,Yes,TVS-Operations-Reports,2,33.3%,Common extra
+Operations | Operations Coordinator,Operations,Operations Coordinator,6,Yes,TVS-Operations-Scheduler,6,100%,Birthright
+Operations | Operations Coordinator,Operations,Operations Coordinator,6,Yes,TVS-Operations-Shared,6,100%,Birthright
+Operations | Warehouse Operative,Operations,Warehouse Operative,7,Yes,TVS-AllStaff-Email,7,100%,Birthright
+Operations | Warehouse Operative,Operations,Warehouse Operative,7,Yes,TVS-AllStaff-Intranet,7,100%,Birthright
+Operations | Warehouse Operative,Operations,Warehouse Operative,7,Yes,TVS-IT-Server-Admin,1,14.3%,Outlier
+Operations | Warehouse Operative,Operations,Warehouse Operative,7,Yes,TVS-Operations-Shared,7,100%,Birthright
+Operations | Warehouse Operative,Operations,Warehouse Operative,7,Yes,TVS-Operations-Stock-Adjust,1,14.3%,Outlier
+Operations | Warehouse Operative,Operations,Warehouse Operative,7,Yes,TVS-Operations-Warehouse-Scanner,7,100%,Birthright
+Payroll | Payroll Manager,Payroll,Payroll Manager,1,Too small to model,TVS-AllStaff-Email,1,100%,Birthright
+Payroll | Payroll Manager,Payroll,Payroll Manager,1,Too small to model,TVS-AllStaff-Intranet,1,100%,Birthright
+Payroll | Payroll Manager,Payroll,Payroll Manager,1,Too small to model,TVS-Payroll-Approver,1,100%,Birthright
+Payroll | Payroll Manager,Payroll,Payroll Manager,1,Too small to model,TVS-Payroll-Shared,1,100%,Birthright
+Payroll | Payroll Manager,Payroll,Payroll Manager,1,Too small to model,TVS-Payroll-System,1,100%,Birthright
+Payroll | Payroll Officer,Payroll,Payroll Officer,4,Yes,TVS-AllStaff-Email,4,100%,Birthright
+Payroll | Payroll Officer,Payroll,Payroll Officer,4,Yes,TVS-AllStaff-Intranet,4,100%,Birthright
+Payroll | Payroll Officer,Payroll,Payroll Officer,4,Yes,TVS-Payroll-BACS-Submit,1,25%,Outlier
+Payroll | Payroll Officer,Payroll,Payroll Officer,4,Yes,TVS-Payroll-Reports,4,100%,Birthright
+Payroll | Payroll Officer,Payroll,Payroll Officer,4,Yes,TVS-Payroll-Shared,4,100%,Birthright
+Payroll | Payroll Officer,Payroll,Payroll Officer,4,Yes,TVS-Payroll-System,4,100%,Birthright

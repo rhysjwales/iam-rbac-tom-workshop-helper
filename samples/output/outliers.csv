@@ -1,0 +1,9 @@
+UserId,Department,JobTitle,CandidateRole,Entitlement,Holders,ClusterSize,ShareOfCluster,Reason
+TVU038,Customer Services,Customer Team Leader,Customer Services | Customer Team Leader,TVS-CustomerServices-Workforce,1,4,25%,Held by only one person in the candidate role
+TVU008,Finance,Finance Manager,Finance | Finance Manager,TVS-Finance-Budget-Admin,1,4,25%,Held by only one person in the candidate role
+TVU032,Customer Services,Customer Adviser,Customer Services | Customer Adviser,TVS-Finance-Ledger-Post,1,8,12.5%,Held by only one person in the candidate role
+TVU025,Operations,Warehouse Operative,Operations | Warehouse Operative,TVS-IT-Server-Admin,1,7,14.3%,Held by only one person in the candidate role
+TVU020,Operations,Warehouse Operative,Operations | Warehouse Operative,TVS-Operations-Stock-Adjust,1,7,14.3%,Held by only one person in the candidate role
+TVU050,IT,Service Desk Analyst,IT | Service Desk Analyst,TVS-Operations-Stock-Adjust,1,5,20%,Held by only one person in the candidate role
+TVU042,Payroll,Payroll Officer,Payroll | Payroll Officer,TVS-Payroll-BACS-Submit,1,4,25%,Held by only one person in the candidate role
+TVU056,Human Resources,HR Adviser,Human Resources | HR Adviser,TVS-Payroll-BACS-Submit,1,4,25%,Held by only one person in the candidate role

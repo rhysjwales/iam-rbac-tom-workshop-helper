@@ -1,0 +1,40 @@
+Entitlement,AllStaffBirthright,Customer Services | Customer Adviser,Customer Services | Customer Team Leader,Finance | Finance Analyst,Finance | Finance Manager,Human Resources | HR Adviser,IT | Service Desk Analyst,IT | Systems Administrator,Operations | Fleet Supervisor,Operations | Operations Coordinator,Operations | Warehouse Operative,Payroll | Payroll Officer
+TVS-AllStaff-Email,Yes,100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright)
+TVS-AllStaff-Intranet,Yes,100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright),100% (Birthright)
+TVS-CustomerServices-Complaints,No,37.5% (Common extra),,,,,,,,,,
+TVS-CustomerServices-CRM,No,100% (Birthright),100% (Birthright),,,,,,,,,
+TVS-CustomerServices-Quality,No,,100% (Birthright),,,,,,,,,
+TVS-CustomerServices-Refunds,No,25% (Occasional),,,,,,,,,,
+TVS-CustomerServices-Shared,No,100% (Birthright),100% (Birthright),,,,,,,,,
+TVS-CustomerServices-Telephony,No,100% (Birthright),100% (Birthright),,,,,,,,,
+TVS-CustomerServices-Workforce,No,,25% (Outlier),,,,,,,,,
+TVS-Finance-Approver,No,,,,100% (Birthright),,,,,,,
+TVS-Finance-Budget-Admin,No,,,,25% (Outlier),,,,,,,
+TVS-Finance-Ledger-Post,No,12.5% (Outlier),,42.9% (Common extra),,,,,,,,
+TVS-Finance-Ledger-Read,No,,,100% (Birthright),100% (Birthright),,,,,,,
+TVS-Finance-Reports,No,,,100% (Birthright),100% (Birthright),,,,,,,
+TVS-Finance-Shared,No,,,100% (Birthright),100% (Birthright),,,,,,,
+TVS-Finance-Treasury-Payments,No,,,,,,,,,,,
+TVS-Finance-Treasury-View,No,,,28.6% (Occasional),,,,,,,,
+TVS-HR-Admin,No,,,,,,,,,,,
+TVS-HR-Portal,No,,,,,100% (Birthright),,,,,,
+TVS-HR-Records,No,,,,,100% (Birthright),,,,,,
+TVS-HR-Recruitment,No,,,,,50% (Common extra),,,,,,
+TVS-HR-Shared,No,,,,,100% (Birthright),,,,,,
+TVS-IT-RemoteSupport,No,,,,,,100% (Birthright),,,,,
+TVS-IT-Server-Admin,No,,,,,,,100% (Birthright),,,14.3% (Outlier),
+TVS-IT-Shared,No,,,,,,100% (Birthright),100% (Birthright),,,,
+TVS-IT-Software-Deploy,No,,,,,,40% (Common extra),,,,,
+TVS-IT-Ticketing,No,,,,,,100% (Birthright),100% (Birthright),,,,
+TVS-Operations-Fleet,No,,,,,,,,100% (Birthright),100% (Birthright),,
+TVS-Operations-Fleet-Admin,No,,,,,,,,100% (Birthright),,,
+TVS-Operations-Reports,No,,,,,,,,,33.3% (Common extra),,
+TVS-Operations-Scheduler,No,,,,,,,,,100% (Birthright),,
+TVS-Operations-Shared,No,,,,,,,,100% (Birthright),100% (Birthright),100% (Birthright),
+TVS-Operations-Stock-Adjust,No,,,,,,20% (Outlier),,,,14.3% (Outlier),
+TVS-Operations-Warehouse-Scanner,No,,,,,,,,,,100% (Birthright),
+TVS-Payroll-Approver,No,,,,,,,,,,,
+TVS-Payroll-BACS-Submit,No,,,,,25% (Outlier),,,,,,25% (Outlier)
+TVS-Payroll-Reports,No,,,,,,,,,,,100% (Birthright)
+TVS-Payroll-Shared,No,,,,,,,,,,,100% (Birthright)
+TVS-Payroll-System,No,,,,,,,,,,,100% (Birthright)

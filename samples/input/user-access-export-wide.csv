@@ -1,0 +1,61 @@
+UserId;Department;JobTitle;Location;EmploymentType;Manager;DataOwner;TVS-AllStaff-Email;TVS-AllStaff-Intranet;TVS-CustomerServices-CRM;TVS-CustomerServices-Complaints;TVS-CustomerServices-Quality;TVS-CustomerServices-Refunds;TVS-CustomerServices-Shared;TVS-CustomerServices-Telephony;TVS-CustomerServices-Workforce;TVS-Finance-Approver;TVS-Finance-Budget-Admin;TVS-Finance-Ledger-Post;TVS-Finance-Ledger-Read;TVS-Finance-Reports;TVS-Finance-Shared;TVS-Finance-Treasury-Payments;TVS-Finance-Treasury-View;TVS-HR-Admin;TVS-HR-Portal;TVS-HR-Records;TVS-HR-Recruitment;TVS-HR-Shared;TVS-IT-RemoteSupport;TVS-IT-Server-Admin;TVS-IT-Shared;TVS-IT-Software-Deploy;TVS-IT-Ticketing;TVS-Operations-Fleet;TVS-Operations-Fleet-Admin;TVS-Operations-Reports;TVS-Operations-Scheduler;TVS-Operations-Shared;TVS-Operations-Stock-Adjust;TVS-Operations-Warehouse-Scanner;TVS-Payroll-Approver;TVS-Payroll-BACS-Submit;TVS-Payroll-Reports;TVS-Payroll-Shared;TVS-Payroll-System
+TVU001;Finance;Finance Analyst;Cardiff;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;Y;Y;Y;Y;;Y;;;;;;;;;;;;;;;;;;;;;;
+TVU002;Finance;Finance Analyst;Swansea;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;Y;Y;Y;Y;;Y;;;;;;;;;;;;;;;;;;;;;;
+TVU003;Finance;Finance Analyst;Bridgend;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;Y;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU004;Finance;Finance Analyst;Cardiff;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU005;Finance;Finance Analyst;Swansea;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU006;Finance;Finance Analyst;Bridgend;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU007;Finance;Finance Analyst;Cardiff;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU008;Finance;Finance Manager;Swansea;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;Y;Y;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU009;Finance;Finance Manager;Bridgend;Contractor;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;Y;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU010;Finance;Finance Manager;Cardiff;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;Y;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU011;Finance;Finance Manager;Swansea;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;Y;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;
+TVU012;Finance;Treasury Analyst;Bridgend;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;
+TVU013;Finance;Treasury Analyst;Cardiff;Permanent;Carys Vaughan;Carys Vaughan;Y;Y;;;;;;;;;;;;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;
+TVU014;Operations;Operations Coordinator;Swansea;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;Y;Y;Y;;;;;;;
+TVU015;Operations;Operations Coordinator;Bridgend;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;Y;Y;Y;;;;;;;
+TVU016;Operations;Operations Coordinator;Cardiff;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;;Y;Y;;;;;;;
+TVU017;Operations;Operations Coordinator;Swansea;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;;Y;Y;;;;;;;
+TVU018;Operations;Operations Coordinator;Bridgend;Contractor;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;;Y;Y;;;;;;;
+TVU019;Operations;Operations Coordinator;Cardiff;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;;Y;Y;;;;;;;
+TVU020;Operations;Warehouse Operative;Swansea;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;Y;;;;;
+TVU021;Operations;Warehouse Operative;Bridgend;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;Y;;;;;
+TVU022;Operations;Warehouse Operative;Cardiff;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;Y;;;;;
+TVU023;Operations;Warehouse Operative;Swansea;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;Y;;;;;
+TVU024;Operations;Warehouse Operative;Bridgend;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;Y;;;;;
+TVU025;Operations;Warehouse Operative;Cardiff;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;Y;;;;;;;;Y;;Y;;;;;
+TVU026;Operations;Warehouse Operative;Swansea;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;Y;;;;;
+TVU027;Operations;Fleet Supervisor;Bridgend;Contractor;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;;;Y;;;;;;;
+TVU028;Operations;Fleet Supervisor;Cardiff;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;;;Y;;;;;;;
+TVU029;Operations;Fleet Supervisor;Swansea;Permanent;Rhys Llewellyn;Rhys Llewellyn;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;;;Y;;;;;;;
+TVU030;Customer Services;Customer Adviser;Bridgend;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;Y;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU031;Customer Services;Customer Adviser;Cardiff;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;Y;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU032;Customer Services;Customer Adviser;Swansea;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;Y;;;Y;Y;;;;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU033;Customer Services;Customer Adviser;Bridgend;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU034;Customer Services;Customer Adviser;Cardiff;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU035;Customer Services;Customer Adviser;Swansea;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU036;Customer Services;Customer Adviser;Bridgend;Contractor;Ffion Meredith;Ffion Meredith;Y;Y;Y;;;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU037;Customer Services;Customer Adviser;Cardiff;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU038;Customer Services;Customer Team Leader;Swansea;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;Y;;Y;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU039;Customer Services;Customer Team Leader;Bridgend;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;Y;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU040;Customer Services;Customer Team Leader;Cardiff;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;Y;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU041;Customer Services;Customer Team Leader;Swansea;Permanent;Ffion Meredith;Ffion Meredith;Y;Y;Y;;Y;;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+TVU042;Payroll;Payroll Officer;Bridgend;Permanent;Owain Bowen;Owain Bowen;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;Y;Y
+TVU043;Payroll;Payroll Officer;Cardiff;Permanent;Owain Bowen;Owain Bowen;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;Y
+TVU044;Payroll;Payroll Officer;Swansea;Permanent;Owain Bowen;Owain Bowen;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;Y
+TVU045;Payroll;Payroll Officer;Bridgend;Contractor;Owain Bowen;Owain Bowen;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;Y;Y
+TVU046;Payroll;Payroll Manager;Cardiff;Permanent;Owain Bowen;Owain Bowen;Y;Y;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Y;;;Y;Y
+TVU047;IT;Service Desk Analyst;Swansea;Permanent;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;Y;;Y;Y;Y;;;;;;;;;;;;
+TVU048;IT;Service Desk Analyst;Bridgend;Permanent;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;Y;;Y;Y;Y;;;;;;;;;;;;
+TVU049;IT;Service Desk Analyst;Cardiff;Permanent;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;Y;;Y;;Y;;;;;;;;;;;;
+TVU050;IT;Service Desk Analyst;Swansea;Permanent;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;Y;;Y;;Y;;;;;;Y;;;;;;
+TVU051;IT;Service Desk Analyst;Bridgend;Permanent;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;Y;;Y;;Y;;;;;;;;;;;;
+TVU052;IT;Systems Administrator;Cardiff;Permanent;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;;Y;Y;;Y;;;;;;;;;;;;
+TVU053;IT;Systems Administrator;Swansea;Permanent;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;;Y;Y;;Y;;;;;;;;;;;;
+TVU054;IT;Systems Administrator;Bridgend;Contractor;Seren Parry;Seren Parry;Y;Y;;;;;;;;;;;;;;;;;;;;;;Y;Y;;Y;;;;;;;;;;;;
+TVU055;Human Resources;HR Adviser;Cardiff;Permanent;Gethin Griffiths;Gethin Griffiths;Y;Y;;;;;;;;;;;;;;;;;Y;Y;Y;Y;;;;;;;;;;;;;;;;;
+TVU056;Human Resources;HR Adviser;Swansea;Permanent;Gethin Griffiths;Gethin Griffiths;Y;Y;;;;;;;;;;;;;;;;;Y;Y;Y;Y;;;;;;;;;;;;;;Y;;;
+TVU057;Human Resources;HR Adviser;Bridgend;Permanent;Gethin Griffiths;Gethin Griffiths;Y;Y;;;;;;;;;;;;;;;;;Y;Y;;Y;;;;;;;;;;;;;;;;;
+TVU058;Human Resources;HR Adviser;Cardiff;Permanent;Gethin Griffiths;Gethin Griffiths;Y;Y;;;;;;;;;;;;;;;;;Y;Y;;Y;;;;;;;;;;;;;;;;;
+TVU059;Human Resources;HR Manager;Swansea;Permanent;Gethin Griffiths;Gethin Griffiths;Y;Y;;;;;;;;;;;;;;;;Y;Y;Y;;Y;;;;;;;;;;;;;;;;;
+TVU060;Human Resources;HR Manager;Bridgend;Permanent;Gethin Griffiths;Gethin Griffiths;Y;Y;;;;;;;;;;;;;;;;Y;Y;Y;;Y;;;;;;;;;;;;;;;;;
