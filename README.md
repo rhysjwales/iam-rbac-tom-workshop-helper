@@ -4,7 +4,7 @@ A 100% client-side, zero-upload browser demo that turns a raw user access export
 
 This is a practical demo of identity and access management practice, using a fictional user access export for **Taff Valley Services**. All sample data is synthetic.
 
-Planned live demo: `rhysj.wales/tools/rbac-tom-workshop/`
+Live demo: [https://rhysj.wales/tools/rbac-tom-workshop/](https://rhysj.wales/tools/rbac-tom-workshop/)
 
 ## Privacy & Security Guarantees
 
